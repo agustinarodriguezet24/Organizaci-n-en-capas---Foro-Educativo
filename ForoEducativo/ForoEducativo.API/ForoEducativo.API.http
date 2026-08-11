@@ -1,0 +1,6 @@
+@ForoEducativo.API_HostAddress = http://localhost:5160
+
+GET {{ForoEducativo.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
